@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ink: #1d1813;
+  --color-canvas: #f6f1eb;
+  --color-cocoa: #744e2f;
+  --color-gold: #d29a4a;
+  --color-mist: #efe4d8;
+  --color-rose: #c88f7a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Sora", "Avenir Next", "Segoe UI", sans-serif;
+  color: var(--color-ink);
+  background:
+    radial-gradient(1200px 700px at 12% -10%, rgba(210, 154, 74, 0.2), transparent 65%),
+    radial-gradient(1000px 600px at 88% 0%, rgba(116, 78, 47, 0.2), transparent 60%),
+    linear-gradient(180deg, #fffdf9 0%, #f6eee5 40%, #f2e8dd 100%);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Cormorant Garamond", "Georgia", serif;
+}
+
+main {
+  min-height: calc(100vh - 220px);
+}
+
+a {
+  color: inherit;
+  text-decoration-color: rgba(116, 78, 47, 0.45);
+  text-underline-offset: 0.2em;
+}
+
+::selection {
+  background: rgba(210, 154, 74, 0.3);
+}
+
+:focus-visible {
+  outline: 2px solid #7a4b1f;
+  outline-offset: 2px;
+}
+
+.lux-card {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.92), rgba(255, 249, 241, 0.92));
+  border: 1px solid rgba(116, 78, 47, 0.16);
+  box-shadow: 0 20px 34px rgba(29, 24, 19, 0.1);
+}
+
+.section-shell {
+  position: relative;
+}
+
+.section-shell::before {
+  content: "";
+  position: absolute;
+  inset: -14px;
+  border-radius: 2rem;
+  background: linear-gradient(135deg, rgba(210, 154, 74, 0.1), rgba(200, 143, 122, 0.08));
+  z-index: -1;
+}
